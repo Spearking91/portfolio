@@ -51,6 +51,15 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
         )}
 
         <p className="py-4 text-lg">{project.description}</p>
+        {project.testlogins && (
+          <p>
+            You can use these guest credentials to login:
+            <br />
+            Email: {project.testlogins.email}
+            <br />
+            Password: {project.testlogins.password}
+          </p>
+        )}
 
         <div className="flex flex-wrap gap-2">
           {project.stack.map((tag) => (

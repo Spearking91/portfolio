@@ -47,6 +47,10 @@ export type Projecty = {
   year: string;
   summary: string;
   description: string;
+  testlogins?: {
+    email: string;
+    password: string;
+  };
   stack: string[];
   githubUrl?: string;
   liveUrl?: string;
@@ -63,6 +67,7 @@ export const projects: Projecty[] = [
       "A jewelry storefront built with Next.js, TypeScript, and Supabase.",
     description:
       "In 2026 I expanded into Next.js for marketing sites and app-like web UIs. I care about routing structure, loading states, and connecting the same Supabase data layer used on mobile so products feel consistent across platforms.",
+
     stack: ["Next.js", "TypeScript", "Supabase", "DaisyUI"],
     githubUrl: "https://github.com/Spearking91/jewels",
     liveUrl: "https://oycejewels.vercel.app",
@@ -74,31 +79,43 @@ export const projects: Projecty[] = [
     summary: "An ecommerce site for a wholesale and retail shop",
     description:
       "In 2026 I expanded into Next.js for marketing sites and app-like web UIs. I care about routing structure, loading states, and connecting the same Supabase data layer used on mobile so products feel consistent across platforms.",
+    testlogins: {
+      email: "guest@example.com",
+      password: "password@123",
+    },
     stack: ["Next.js", "TypeScript", "Supabase", "DaisyUI"],
     githubUrl: "https://github.com/Spearking91/dessa_bliss_site",
     liveUrl: "https://dessabliss.vercel.app",
   },
   {
-    slug: "nextjs-web-apps",
+    slug: "nextjs-web-apps-3",
     title: "Stock Sync",
     year: "2026",
     summary: "An ecommerce site for a wholesale and retail shop",
     description:
       "In 2026 I expanded into Next.js for marketing sites and app-like web UIs. I care about routing structure, loading states, and connecting the same Supabase data layer used on mobile so products feel consistent across platforms.",
+    testlogins: {
+      email: "guest@example.com",
+      password: "password@123",
+    },
     stack: ["Next.js", "TypeScript", "Supabase", "DaisyUI"],
     githubUrl: "https://github.com/Spearking91/stocksync",
     liveUrl: "https://stocksync.vercel.app",
   },
   {
-    slug: "React native app",
-    title: "Astream",
-    year: "2025",
-    summary: "A chat application",
+    slug: "nextjs-web-apps-4",
+    title: "Telesales Tracker App",
+    year: "2026",
+    summary: "A Call Tracker app",
     description:
       "In 2026 I expanded into Next.js for marketing sites and app-like web UIs. I care about routing structure, loading states, and connecting the same Supabase data layer used on mobile so products feel consistent across platforms.",
-    stack: ["React Native", "TypeScript", "Supabase"],
-    githubUrl: "https://github.com/Spearking91/stocksync",
-    liveUrl: "https://stocksync.vercel.app",
+    testlogins: {
+      email: "guest@example.com",
+      password: "password@123",
+    },
+    stack: ["Next.JS", "TypeScript", "Supabase"],
+    githubUrl: "https://github.com/Spearking91/trackersite",
+    liveUrl: "https://telesalestrackersite.vercel.app",
   },
 ];
 
@@ -112,7 +129,6 @@ export type TimelineItem = {
 };
 
 export const items: TimelineItem[] = [
-  
   {
     date: "Mar 2025 – Jan 2026",
     title: "Manager",
